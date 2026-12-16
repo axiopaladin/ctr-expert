@@ -1,0 +1,10 @@
+ui_meta:
+  hermes-bots:
+    shape: orb:234
+    color: '#c40d0d'
+    imageKind: shape
+    title: Citro
+    created: 1797322708944
+    custom: true
+_ui_meta_revisions:
+  hermes-bots: 6
