@@ -15,7 +15,7 @@ All original contents from this repo are released under the GPL v3. However, som
 have been sourced or forked from elsewhere and are released under their own licenses.
 For the following skills under `skills/reverse-engineering`:
 
-| Skill | Source | License |
-| :---- | :----- | :-----: |
-| `ghidra` | Forked from [Trail of Bits](https://github.com/trailofbits/skills-curated) | MIT |
-| `nintendo-3ds-internals` | Indexes the contents of [3dbrew Wiki](https://www.3dbrew.org) | ? |
+| Skill                    | Source                                                                                        |  License   |
+| :----------------------- | :-------------------------------------------------------------------------------------------- | :--------: |
+| `ghidra`                 | Forked from [Trail of Bits](https://github.com/trailofbits/skills-curated)' `ghidra-headless` | Apache 2.0 |
+| `nintendo-3ds-internals` | Indexes the contents of [3dbrew Wiki](https://www.3dbrew.org)                                 |     ?      |
